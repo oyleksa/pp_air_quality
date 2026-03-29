@@ -32,7 +32,7 @@ try:
             print(f"🚨 Alert: In {process['Station']} on {process['Time'][:10]}, the air pollution was really high {process['Average']}.")
 
     analyzer.min_max_pollution()
-
+    
     raport_to_ai = {
         "City" : config["city_for_prediction"],
         "User-defined threshold" : user_norm,

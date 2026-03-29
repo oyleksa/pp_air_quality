@@ -1,0 +1,12 @@
+.venv/
+venv/
+env/
+__pycache__/
+
+src/settings.json
+.DS_Store
+
+*.pyc
+*.log
+
+archive/
